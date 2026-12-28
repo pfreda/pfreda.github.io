@@ -8,6 +8,38 @@ title: The Road So Far
 <div class="timeline">
 
 <div class="timeline-item">
+<div class="timeline-date">January &ndash; May 2027</div>
+<ul>
+<li>Prepared a lecture &ldquo;Network Biology, Network Science, and Knowledge Representation&rdquo; in the Advanced Organoid and Organ-Chips Training Program at Cedars-Sinai.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-date">December 2026</div>
+<ul>
+<li>Attended the Cedars-Sinai Health Sciences University New PI Bootcamp on December 17 in West Hollywood, California. The program focused on getting a research program up and running at Cedars-Sinai.</li>
+<li>Co-authored &ldquo;<a href="https://doi.org/10.1093/bioinformatics/btag926" target="_blank" rel="noopener">EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery</a>,&rdquo; published in <em>Bioinformatics</em> on December 9.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-date">November 2026</div>
+<ul>
+<li>Presented the workshop, &ldquo;Building AI Agents for Biomedical Research&rdquo;, at BIOINFO/GIW ISCB-Asia 2026 in Seoul, South Korea.</li>
+<li>Presented the workshop, &ldquo;AI and Curriculum Building&rdquo;, at the Cedars-Sinai Educator Academy Workshop in Los Angeles.</li>
+<li>Began mentoring two students in the Long Beach Polytechnic High School Biomedical Research Course through the UCLA and Cedars-Sinai High School Training Program (November 2026 &ndash; February 2027).</li>
+<li>Contributed to the Cedars-Sinai Career Development Award Grant (CDAG) Writing Course (November &ndash; December 2026).</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-date">October 2026</div>
+<ul>
+<li>Served on the &ldquo;AI and Sustainable Healthcare Systems Research&rdquo; panel and presented &ldquo;Knowledge-Guided Clinical Dataset Engineering with Agentic AI&rdquo; at the Sikand SITI Center Symposium at California State University, Los Angeles.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
 <div class="timeline-date">September 2026</div>
 <ul>
 <li>Presented work on agentic dataset engineering entitled "Unsupervised Clinical Dataset Engineering with Agentic AI" as part of Cedars-Sinai Guerin Children's Hospital (<a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/guerin-childrens.html" target="_blank" rel="noopener">CSGC</a>) Data Science Workshop. </li>
@@ -19,9 +51,9 @@ title: The Road So Far
 <ul>
 <li>Published a preprint entitled <a href="https://www.biorxiv.org/content/10.64898/2026.07.08.737358v4.abstract" target="_blank" rel="noopener">EcoXAI</a>, an autonomous agentic Ecosystem for EXplainable Artificial Intelligence and biomedical discovery on bioRxiv. The official manuscript was submitted to <a href="https://academic.oup.com/bioinformatics" target="_blank" rel="noopener">Bioinformatics</a> as an Application's Note.</li>
 <li>Published a preprint entitled <a href="https://www.biorxiv.org/content/10.64898/2026.08.20.746074v2.abstract" target="_blank" rel="noopener">ASAREE</a>, an Analytical Sandbox for Agentic AI Research, Engineering, and Experimentation on bioRxiv. The official manuscript was submitted to <a href="https://academic.oup.com/bioinformatics" target="_blank" rel="noopener">Bioinformatics</a> as an Application's Note.</li>
-<li>Published a preprint entitled <a href="https://www.biorxiv.org/content/10.64898/2026.08.20.746074v2.abstract" target="_blank" rel="noopener">Advancing Interaction-Sensitive Feature Selection: Novel Relief-Based Algorithms, Expanded Comparisons, and Recommendations for Biomedical Data Mining</a> on arXiv. The official manuscript was submitted to <a href="https://link.springer.com/journal/13040" target="_blank" rel="noopener">BioData Mining</a> as an original research paper.</li>
+<li>Published a preprint entitled <a href="https://arxiv.org/abs/2608.28552" target="_blank" rel="noopener">Advancing Interaction-Sensitive Feature Selection: Novel Relief-Based Algorithms, Expanded Comparisons, and Recommendations for Biomedical Data Mining</a> on arXiv. The official manuscript was submitted to <a href="https://link.springer.com/journal/13040" target="_blank" rel="noopener">BioData Mining</a> as an original research paper.</li>
 <li>Presented work on clinical agentic AI dataset engineering at the <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/biomedical-sciences/biomedical-imaging.html" target="_blank" rel="noopener">Biomedical Imaging Research Institute</a>'s Mini Workshop for Agentic AI Discussion at Cedars-Sinai Medical Center on 8/2026.</li>
-<li>Began teaching as a guest lecturer in the "Computational Biology" course offered through Cedars-Sinai Health Sciences University's PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a>.</li>
+<li>Helped develop and taught in &ldquo;Computational Biology&rdquo; (HAI 300A) in Cedars-Sinai Health Sciences University's PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a> (August &ndash; December 2026).</li>
 </ul>
 </div>
 
@@ -37,6 +69,13 @@ title: The Road So Far
 <div class="timeline-date">June 2026</div>
 <ul>
 <li>Completed a course on agentic AI development entitled "Foundation: Introduction to LangChain - Python" provided by <a href="https://academy.langchain.com/" target="_blank" rel="noopener">LangChain Academy</a>. Certificate available <a href="https://academy.langchain.com/certificates/whjazq0clq" target="_blank" rel="noopener">here</a>.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-date">May 2026</div>
+<ul>
+<li>Began serving as co-chair of the Science Café Committee in the Department of Computational Biomedicine at Cedars-Sinai Health Sciences University.</li>
 </ul>
 </div>
 
@@ -76,6 +115,14 @@ title: The Road So Far
 <div class="timeline-date">January 2026</div>
 <ul>
 <li>Published "<a href="https://www.nature.com/articles/s41598-025-31453-9" target="_blank" rel="noopener">Leveraging automated machine learning to benchmark, deconstruct, and compare frailty indices for predicting adverse spinal surgery outcomes</a>" in <em>Scientific Reports</em>.</li>
+</ul>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-date">2026</div>
+<ul>
+<li>Joined the Optimizing Advancement of Wise Leaders (OaWL) Program at Cedars-Sinai Health Sciences University.</li>
+<li>Served as a peer reviewer for the <em>Journal of Back and Musculoskeletal Rehabilitation</em>.</li>
 </ul>
 </div>
 

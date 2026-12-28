@@ -13,6 +13,10 @@ title: Publications
 <h2>Peer-Reviewed Articles & Reviews</h2>
 
 <div class="publication-item">
+<p>Matsumoto, N., Choi, H., <strong>Freda, P.J.</strong>, Orlenko, A., Venkatesan, M., Hernandez, M.E., Wang, Z.P., Moore, J.H. 2026. <a href="https://doi.org/10.1093/bioinformatics/btag926" target="_blank" rel="noopener">EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery</a>. <em>Bioinformatics</em>. btag926.</p>
+</div>
+
+<div class="publication-item">
 <p>Ghosh, A., <strong>Freda, P.J.</strong>, Shahrestani, S., Orlenko, A., Scheer, J.K., Obafemi-Ajayi, T., Moore, J.H., Walker, C.T. 2026. <a href="https://www.nature.com/articles/s41598-025-31453-9" target="_blank" rel="noopener">Leveraging automated machine learning to benchmark, deconstruct, and compare frailty indices for predicting adverse spinal surgery outcomes</a>. <em>Scientific Reports</em>. 16, 1849.</p>
 </div>
 
@@ -98,10 +102,58 @@ title: Publications
 </div>
 
 <div class="publications-section">
+<h2>Preprints</h2>
+
+<div class="publication-item">
+<p>Kazemi-Nia, K., Bandhey, H., <strong>Freda, P.J.</strong>, Urbanowicz, R.J. 2026. <a href="https://arxiv.org/abs/2608.28552" target="_blank" rel="noopener">Advancing Interaction-Sensitive Feature Selection: Novel Relief-Based Algorithms, Expanded Comparisons, and Recommendations for Biomedical Data Mining</a>. <em>arXiv</em>.</p>
+</div>
+
+<div class="publication-item">
+<p>Moran, J., <strong>Freda, P.J.</strong>, Ghosh, A., Walker, C.T., Hernandez, M.E., Moore, J.H. 2026. <a href="https://doi.org/10.64898/2026.08.20.746074" target="_blank" rel="noopener">ASAREE: An Analytical Sandbox for Agentic AI Research, Engineering, and Experimentation</a>. <em>bioRxiv</em>.</p>
+</div>
+
+<div class="publication-item">
+<p>Sng, L.M., O&rsquo;Brien, M.J., Hosking, B., Szul, P., Reguant, R., Venkatesan, M., <strong>Freda, P.J.</strong>, et al. 2025. <a href="https://doi.org/10.1101/2025.10.19.25338331" target="_blank" rel="noopener">Novel Epistatic Interaction Between RBMS3 and CDKN2B-AS1 in Coronary Artery Disease Risk Identified by Machine Learning Tool VariantSpark</a>. <em>medRxiv</em>.</p>
+</div>
+
+<div class="publication-item">
+<p>Hernandez, J.G., Ghosh, A., <strong>Freda, P.J.</strong>, Meng, Y., Matsumoto, N., Moore, J.H. 2025. <a href="https://arxiv.org/abs/2505.22746" target="_blank" rel="noopener">StarBASE-GP: Biologically-Guided Automated Machine Learning for Genotype-to-Phenotype Association Analysis</a>. <em>arXiv</em>.</p>
+</div>
+</div>
+
+<div class="publications-section">
 <h2>Abstracts, Presentations & Posters</h2>
 
 <div class="publication-item">
+<p>&ldquo;Building AI Agents for Biomedical Research.&rdquo; Invited presentation, BIOINFO/GIW ISCB-Asia 2026, Seoul, South Korea, November 2026.</p>
+</div>
+
+<div class="publication-item">
+<p>&ldquo;AI and Curriculum Building.&rdquo; Educator Academy Workshop, Cedars-Sinai Medical Center, Los Angeles, California, November 2026.</p>
+</div>
+
+<div class="publication-item">
+<p>&ldquo;Knowledge-Guided Clinical Dataset Engineering with Agentic AI&rdquo; and &ldquo;AI and Sustainable Healthcare Systems Research&rdquo; (panel). Sikand SITI Center Symposium, California State University, Los Angeles, October 2026.</p>
+</div>
+
+<div class="publication-item">
+<p>&ldquo;Unsupervised Clinical Dataset Engineering with Agentic AI.&rdquo; Data Science Workshop, Cedars-Sinai Guerin Children&rsquo;s Hospital, September 2026.</p>
+</div>
+
+<div class="publication-item">
+<p>&ldquo;Agentic AI Methods, Systems, and Software for <em>in silico</em> Team Science&rdquo; (workshop) and &ldquo;Agents in the Core: How Your Core is Using Agentic AI (Or How it Should Be)&rdquo; (panel). <a href="https://www.iscb.org/ismb2026/home" target="_blank" rel="noopener">Intelligent Systems for Molecular Biology (ISMB)</a>, Washington, DC, July 2026.</p>
+</div>
+
+<div class="publication-item">
+<p>Ghosh, A., <strong>Freda, P.J.</strong>, Moore, J.H., Walker, C.T. 2025. Automated Novel Machine Learning Algorithms Outperform Electronic Frailty Indices in Predicting Adverse Outcomes after Lumbar Spinal Fusion. Abstract, AANS/CNS Spine Section Annual Meeting, February 23.</p>
+</div>
+
+<div class="publication-item">
 <p>Orlenko, A., <strong>Freda, P.J.</strong>, Ghosh, A., Choi, H., Matsumoto, N., Bright, T.J., Walker, C.T., Obafemi-Ajayi, T., Moore, J.H. 2024. Cluster Analysis reveals Socioeconomic Disparities among Elective Spine Surgery Patients. Pacific Symposium on Biocomputing, Kona, Hawaii.</p>
+</div>
+
+<div class="publication-item">
+<p>Walker, C.T., <strong>Freda, P.J.</strong>, Ghosh, A., Matsumoto, N., Orlenko, A., Choi, H., Obafemi-Ajayi, T., Moore, J.H. 2023. Machine learning models predict outcomes of hospital re-admission, prolonged length of stay and adverse discharge disposition after elective spinal fusion surgery. Abstract, AANS/CNS Joint Section of Spine and Peripheral Nerves Annual Meeting, March 19.</p>
 </div>
 
 <div class="publication-item">

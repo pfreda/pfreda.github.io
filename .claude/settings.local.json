@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push)",
+      "Bash(grep:*)",
+      "Skill(frontend-design)",
+      "WebFetch(domain:www.nature.com)",
+      "WebSearch",
+      "Bash(pdftotext:*)",
+      "Bash(git revert:*)",
+      "WebFetch(domain:academictree.org)",
+      "WebFetch(domain:genealogy.math.ndsu.nodak.edu)",
+      "WebFetch(domain:clas.ucdenver.edu)",
+      "Bash(git ls-remote *)",
+      "Bash(git fetch *)",
+      "Bash(echo \"FETCH_DONE exit=$?\")",
+      "Bash(awk '{print $2, $11, $12, $13}')",
+      "Bash(rm -f .git/index.lock .git/refs/heads/main.lock .git/refs/remotes/origin/main.lock)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(git config *)",
+      "Bash(dig +short philipfreda.com A)",
+      "Bash(dig +short philipfreda.com CNAME)",
+      "Bash(dig +short www.philipfreda.com)",
+      "Bash(dig +short philipfreda.com NS)",
+      "Bash(git push *)",
+      "Bash(gh api *)"
+    ]
+  }
+}

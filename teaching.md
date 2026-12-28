@@ -20,12 +20,15 @@ title: Teaching & Science Outreach
     <h3>Classroom Instruction</h3>
     <ul>
       <li>
-        <p style="margin-top: 0;">I guest lecture three courses in the graduate level course <strong>Computational Biology (HAI 300A)</strong> as part of <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University's</a> PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a>. The three lectures I teach are:</p>
+        <p style="margin-top: 0;">I helped develop and taught in <strong>Computational Biology (HAI 300A)</strong> from August to December 2026 as part of <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University's</a> PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a>. I delivered three lectures on the following topics.</p>
         <ul>
           <li>Complex Genetic Architectures and Non-Additive Genetic Variation</li>
           <li>Computational Evolutionary Medicine</li>
           <li>Network Biology, Digital Knowledge Representation, and Deep Learning</li>
         </ul>
+      </li>
+      <li style="margin-top: 1.5rem;">
+        <p style="margin-top: 0;">I am scheduled to teach <strong>Network Biology, Network Science, and Knowledge Representation</strong> from January to May 2027 in the Advanced Organoid and Organ-Chips Training Program at the Cedars-Sinai Organoids and Organ-Chips Shared Resources Laboratory.</p>
       </li>
       <li style="margin-top: 1.5rem;">
         <p style="margin-top: 0;">I serve as a Lecturer for <strong>Clinical Informatics (ME-ME100.01)</strong>, a course taught through <a href="https://medschool.ucla.edu/education/md-education/curriculum" target="_blank" rel="noopener">UCLA's Visiting Student Learning Opportunities (VSLO) program</a>. Delivered approximately 5-6 times per year for clinical resident rotations, the curriculum provides residents with a foundational understanding of clinical informatics, the practical applications of AI/ML in modern healthcare, and the nuances and limitations of current clinical frailty metrics to foster data-driven patient care.</p>
@@ -70,6 +73,7 @@ title: Teaching & Science Outreach
 
   <div class="research-focus-item">
     <h3>Workshops</h3>
+    <p>I presented &ldquo;AI and Curriculum Building&rdquo; at the Cedars-Sinai Educator Academy Workshop in Los Angeles in November 2026.</p>
     <p>"Agentic AI Methods, Systems, and Software for <em>in silico</em> Team Science". Presented at the <a href="https://www.iscb.org/ismb2026/home" target="_blank" rel="noopener">Intelligent Systems for Molecular Biology (ISMB) Conference</a> in Washington DC. This workshop guides attendees from foundational large language model concepts to the practical development and deployment of collaborative <em>in silico</em> lab assistant agents designed to accelerate team science.</p>
   </div>
 
@@ -77,6 +81,8 @@ title: Teaching & Science Outreach
     <h3>Advising Experience</h3>
     <ul>
       <li>In total, I have advised 13 undergraduate and graduate students and interns in research across my positions in academia. One of the most rewarding things to experience as a scientist is to see young people embark on their own research journeys and fall in love with the scientific process.</li>
+      <li>From November 2026 to February 2027, I am mentoring two students in the Long Beach Polytechnic High School Biomedical Research Course through the UCLA and Cedars-Sinai High School Training Program.</li>
+      <li>I contributed to the Cedars-Sinai Career Development Award Grant (CDAG) Writing Course from November to December 2026.</li>
       <li>I have served as a Faculty Mentor for the Cedars-Sinai Medical Center Clinical Scholars Grant Writing Workshop, reviewing student grants and providing weekly pedagogical feedback and guidance.</li>
     </ul>
   </div>
