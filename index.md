@@ -7,7 +7,7 @@ show_title: false
 <div class="hero-section">
   <img src="/assets/images/FredaLabLogo.png" alt="Freda Lab Logo" class="hero-logo">
   <div class="hero-content">
-    <h1>Freda Lab</h1>
+    <h1>{{ site.title }}</h1>
     <p class="hero-subtitle">Frontiers in Research, Engineering, and Design in AI</p>
   </div>
 </div>
