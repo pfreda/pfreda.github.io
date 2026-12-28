@@ -8,9 +8,9 @@ title: The Road So Far
 <div class="timeline">
 
 <div class="timeline-item">
-<div class="timeline-date">January &ndash; May 2027</div>
+<div class="timeline-date">January 2027</div>
 <ul>
-<li>Prepared a lecture &ldquo;Network Biology, Network Science, and Knowledge Representation&rdquo; in the Advanced Organoid and Organ-Chips Training Program at Cedars-Sinai.</li>
+<li>Prepared a lecture, &ldquo;Network Biology, Network Science, and Knowledge Representation&rdquo;, for the Advanced Organoid and Organ-Chips Training Program at Cedars-Sinai.</li>
 </ul>
 </div>
 
@@ -25,17 +25,17 @@ title: The Road So Far
 <div class="timeline-item">
 <div class="timeline-date">November 2026</div>
 <ul>
-<li>Presented the workshop, &ldquo;Building AI Agents for Biomedical Research&rdquo;, at BIOINFO/GIW ISCB-Asia 2026 in Seoul, South Korea.</li>
-<li>Presented the workshop, &ldquo;AI and Curriculum Building&rdquo;, at the Cedars-Sinai Educator Academy Workshop in Los Angeles.</li>
-<li>Began mentoring two students in the Long Beach Polytechnic High School Biomedical Research Course through the UCLA and Cedars-Sinai High School Training Program (November 2026 &ndash; February 2027).</li>
-<li>Contributed to the Cedars-Sinai Career Development Award Grant (CDAG) Writing Course (November &ndash; December 2026).</li>
+<li>Presented the workshop, &ldquo;<a href="https://giw2026.ksbi.or.kr/agentic-ai-for-in-silico-team-science-from-llm-basics-to-lab-assistant-agents" target="_blank" rel="noopener">Building AI Agents for Biomedical Research</a>&rdquo;, at <a href="https://giw2026.ksbi.or.kr/" target="_blank" rel="noopener">BIOINFO/GIW ISCB-Asia 2026</a> in Seoul, South Korea.</li>
+<li>Presented the workshop, &ldquo;AI and Curriculum Building&rdquo;, at the <a href="https://www.cedars-sinai.edu/health-sciences-university/education/professional-training/leadership-professional-development.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop in Los Angeles.</li>
+<li>Began mentoring two students in the <a href="https://poly.lbschools.net/" target="_blank" rel="noopener">Long Beach Polytechnic High School</a> Biomedical Research Course through the <a href="https://ctsi.ucla.edu/education-training/high-school-and-undergraduate-programs/long-beach-polytechnic-high-school-program" target="_blank" rel="noopener">UCLA and Cedars-Sinai High School Training Program</a> (November 2026 &ndash; February 2027).</li>
+<li>Contributed to the Cedars-Sinai <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/cancer/education.html" target="_blank" rel="noopener">Career Development Award Grant (CDAG) Writing Course</a> (November &ndash; December 2026).</li>
 </ul>
 </div>
 
 <div class="timeline-item">
 <div class="timeline-date">October 2026</div>
 <ul>
-<li>Served on the &ldquo;AI and Sustainable Healthcare Systems Research&rdquo; panel and presented &ldquo;Knowledge-Guided Clinical Dataset Engineering with Agentic AI&rdquo; at the Sikand SITI Center Symposium at California State University, Los Angeles.</li>
+<li>Served on the &ldquo;AI and Sustainable Healthcare Systems Research&rdquo; panel and presented &ldquo;Knowledge-Guided Clinical Dataset Engineering with Agentic AI&rdquo; at the <a href="https://www.calstatela.edu/academic/sikand/ai-and-sustainable-healthcare-systems-intelligent-infrastructure-and-precision" target="_blank" rel="noopener">Sikand SITI Center Symposium</a> at <a href="https://www.calstatela.edu/" target="_blank" rel="noopener">California State University, Los Angeles</a>.</li>
 </ul>
 </div>
 
@@ -75,7 +75,7 @@ title: The Road So Far
 <div class="timeline-item">
 <div class="timeline-date">May 2026</div>
 <ul>
-<li>Began serving as co-chair of the Science Café Committee in the Department of Computational Biomedicine at Cedars-Sinai Health Sciences University.</li>
+<li>Began serving as co-chair of the Science Café Committee in the <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/computational-biomedicine.html" target="_blank" rel="noopener">Department of Computational Biomedicine</a> at Cedars-Sinai Health Sciences University.</li>
 </ul>
 </div>
 
