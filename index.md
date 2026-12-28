@@ -8,7 +8,7 @@ show_title: false
   <img src="/assets/images/FredaLabLogo.png" alt="Freda Lab Logo" class="hero-logo">
   <div class="hero-content">
     <h1>Freda Lab</h1>
-    <p class="hero-subtitle">Clinical informatics and agentic AI for clinical prediction and discovery</p>
+    <p class="hero-subtitle">Frontiers in Research, Engineering, and Design in AI</p>
   </div>
 </div>
 
@@ -20,7 +20,7 @@ show_title: false
   <div class="intro-card-content">
     <img src="/assets/images/frontpageimage_long.jpg" alt="Research visualization" class="intro-card-image">
     <div class="intro-card-text">
-      <p>The Freda (Frontiers in Research, Engineering, and Design for AI) Lab is based in the <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/computational-biomedicine.html" target="_blank" rel="noopener">Department of Computational Biomedicine</a> at <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University</a>.</p>
+      <p>The Freda (Frontiers in Research, Engineering, and Design in AI) Lab is based in the <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/computational-biomedicine.html" target="_blank" rel="noopener">Department of Computational Biomedicine</a> at <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University</a>.</p>
 
       <p>We build AI systems that prepare clinical data for research, predict patient outcomes, and generate hypotheses that researchers can test. We use electronic health records (EHRs), including clinical notes and imaging, to study adverse clinical outcomes such as complications after spine surgery and risks related to substance use. For biomedical discovery, we use curated knowledge sources, like knowledge graphs, to help AI agents draw on existing evidence and identify ideas worth investigating.</p>
 
