@@ -139,6 +139,7 @@ a:hover {
 
 .wordmark-accent {
   color: var(--color-accent);
+  -webkit-text-fill-color: currentColor;
 }
 
 @supports (-webkit-background-clip: text) or (background-clip: text) {
