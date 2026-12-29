@@ -8,7 +8,8 @@ show_title: false
   <img src="/assets/images/FredaLabLogo.png?v=2" alt="FREDA logo with a mountain peak, gear, and knowledge graph" class="hero-logo">
   <div class="hero-content">
     <h1>{% include site-wordmark.html %}</h1>
-    <p class="hero-subtitle">Frontiers in Research, Engineering, and Design in <span class="wordmark-accent">AI</span></p>
+    <p class="hero-subtitle">Frontiers in Research, Engineering, and Design in&nbsp;<span class="wordmark-accent">AI</span></p>
+    <p class="hero-affiliation">@ Cedars-Sinai Health Sciences University</p>
   </div>
 </div>
 
