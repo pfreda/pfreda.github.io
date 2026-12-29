@@ -10,7 +10,7 @@ title: Education
     <img src="/assets/images/2024/03/university-pennsylvania_193.jpg" alt="University of Pennsylvania">
   </div>
   <div class="education-content">
-    <h3>T32 Postdoctoral Training in Computational Biomedicine, AI, and Machine Learning</h3>
+    <h3>T32 Postdoctoral Training in Computational Biomedicine, Artificial Intelligence, and Machine Learning</h3>
     <div class="education-institution">University of Pennsylvania, Perelman School of Medicine</div>
     <div class="education-dates">2019 – 2022</div>
     <p>Postdoctoral training in computational biomedicine, artificial intelligence, and machine learning under the mentorship of Jason H. Moore, PhD. Research focused on predicting adverse clinical outcomes including opioid use disorder and psychiatric diseases using electronic medical records and genetic biobanks.</p>
