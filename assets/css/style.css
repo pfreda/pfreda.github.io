@@ -319,7 +319,10 @@ blockquote {
   text-align: center;
   margin: 0 0 3rem;
   padding: 1.2rem 1.5rem;
-  background: radial-gradient(ellipse at top, var(--color-primary-glow), transparent 72%), var(--color-bg-card);
+  background:
+    var(--gradient-accent) center top / 3rem 2px no-repeat,
+    radial-gradient(ellipse at top, var(--color-primary-glow), transparent 72%),
+    var(--color-bg-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
@@ -345,26 +348,29 @@ blockquote {
   line-height: 1.4;
 }
 
-.hero-quote::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 3rem;
-  height: 2px;
-  transform: translateX(-50%);
-  border-radius: 2px;
-  background: var(--gradient-accent);
-}
-
+.hero-quote::before,
 .hero-quote::after {
   content: '';
   position: absolute;
   inset: 0;
-  z-index: -1;
-  background: linear-gradient(120deg, rgba(126, 231, 135, 0.13), rgba(88, 166, 255, 0.16));
   transform-origin: bottom;
   transition: filter var(--transition), transform var(--transition);
+}
+
+.hero-quote::before {
+  z-index: -2;
+  background: linear-gradient(120deg, rgba(126, 231, 135, 0.065), rgba(88, 166, 255, 0.09));
+  clip-path: polygon(
+    0 57%, 6% 48%, 11% 53%, 17% 52%, 22% 43%, 27% 34%,
+    30% 36%, 35% 46%, 41% 50%, 47% 47%, 53% 40%, 58% 33%,
+    62% 34%, 68% 44%, 74% 48%, 79% 42%, 83% 34%, 86% 35%,
+    91% 44%, 96% 49%, 100% 46%, 100% 100%, 0 100%
+  );
+}
+
+.hero-quote::after {
+  z-index: -1;
+  background: linear-gradient(120deg, rgba(126, 231, 135, 0.13), rgba(88, 166, 255, 0.16));
   clip-path: polygon(
     0 71%, 4% 64%, 8% 52%, 12% 44%, 15% 43%, 18% 47%,
     22% 58%, 26% 65%, 30% 68%, 35% 66%, 40% 61%, 44% 60%,
@@ -386,6 +392,10 @@ blockquote {
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero-quote:hover::before {
+    transform: scaleY(1.06);
+  }
+
   .hero-quote:hover::after {
     transform: scaleY(1.12);
   }
