@@ -13,9 +13,10 @@ show_title: false
   </div>
 </div>
 
-<blockquote class="hero-quote">
-  "Beyond mountains, there are mountains." — Haitian proverb
-</blockquote>
+<figure class="hero-quote">
+  <blockquote>“Beyond mountains, there are mountains.”</blockquote>
+  <figcaption>Haitian proverb</figcaption>
+</figure>
 
 <div class="intro-card">
   <div class="intro-card-content">
