@@ -137,6 +137,25 @@ a:hover {
   text-shadow: 0 0 20px var(--color-primary-glow);
 }
 
+.wordmark-accent {
+  color: var(--color-accent);
+}
+
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .wordmark-accent {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@media (forced-colors: active) {
+  .wordmark-accent {
+    color: inherit;
+  }
+}
+
 .site-nav {
   display: flex;
   gap: 0.25rem;
