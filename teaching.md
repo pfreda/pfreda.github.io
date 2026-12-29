@@ -73,7 +73,8 @@ title: Teaching & Science Outreach
 
   <div class="research-focus-item">
     <h3>Workshops</h3>
-    <p>I presented &ldquo;AI and Curriculum Building&rdquo; at the Cedars-Sinai Educator Academy Workshop in Los Angeles in November 2026.</p>
+    <p>I led &ldquo;From Prompt to Manuscript: A Hands-On Guide to AI-Assisted Scientific Writing&rdquo; for surgery residents in the Cedars-Sinai Caffeine &amp; Science seminar series on December 14, 2026. In this one-hour workshop, residents practiced using large language models to organize research ideas, outline manuscript sections, and revise drafts for clarity. We used examples from published clinical papers and discussed how to verify AI-generated claims and references, protect confidential information, and retain responsibility for the final manuscript.</p>
+    <p>I presented &ldquo;AI and Curriculum Building&rdquo; at the <a href="https://www.cedars-sinai.edu/education/professional-training-programs/educator-academy.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop in Los Angeles in November 2026.</p>
     <p>"Agentic AI Methods, Systems, and Software for <em>in silico</em> Team Science". Presented at the <a href="https://www.iscb.org/ismb2026/home" target="_blank" rel="noopener">Intelligent Systems for Molecular Biology (ISMB) Conference</a> in Washington DC. This workshop guides attendees from foundational large language model concepts to the practical development and deployment of collaborative <em>in silico</em> lab assistant agents designed to accelerate team science.</p>
   </div>
 

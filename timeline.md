@@ -18,6 +18,7 @@ title: The Road So Far
 <div class="timeline-date">December 2026</div>
 <ul>
 <li>Attended the Cedars-Sinai Health Sciences University New PI Bootcamp on December 17 in West Hollywood, California. The program focused on getting a research program up and running at Cedars-Sinai.</li>
+<li>Presented a lecture, &ldquo;From Prompt to Manuscript: A Hands-On Guide to AI-Assisted Scientific Writing&rdquo;, for surgery residents in the Cedars-Sinai Caffeine &amp; Science seminar series on December 14.</li>
 <li>Co-authored &ldquo;<a href="https://doi.org/10.1093/bioinformatics/btag926" target="_blank" rel="noopener">EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery</a>,&rdquo; published in <em>Bioinformatics</em> on December 9.</li>
 </ul>
 </div>
@@ -26,7 +27,7 @@ title: The Road So Far
 <div class="timeline-date">November 2026</div>
 <ul>
 <li>Presented the workshop, &ldquo;<a href="https://giw2026.ksbi.or.kr/agentic-ai-for-in-silico-team-science-from-llm-basics-to-lab-assistant-agents" target="_blank" rel="noopener">Building AI Agents for Biomedical Research</a>&rdquo;, at <a href="https://giw2026.ksbi.or.kr/" target="_blank" rel="noopener">BIOINFO/GIW ISCB-Asia 2026</a> in Seoul, South Korea.</li>
-<li>Presented the workshop, &ldquo;AI and Curriculum Building&rdquo;, at the <a href="https://www.cedars-sinai.edu/health-sciences-university/education/professional-training/leadership-professional-development.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop in Los Angeles.</li>
+<li>Presented the workshop, &ldquo;AI and Curriculum Building&rdquo;, at the <a href="https://www.cedars-sinai.edu/education/professional-training-programs/educator-academy.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop in Los Angeles.</li>
 <li>Began mentoring two students in the <a href="https://poly.lbschools.net/" target="_blank" rel="noopener">Long Beach Polytechnic High School</a> Biomedical Research Course through the <a href="https://ctsi.ucla.edu/education-training/high-school-and-undergraduate-programs/long-beach-polytechnic-high-school-program" target="_blank" rel="noopener">UCLA and Cedars-Sinai High School Training Program</a> (November 2026 &ndash; February 2027).</li>
 <li>Contributed to the Cedars-Sinai <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/cancer/education.html" target="_blank" rel="noopener">Career Development Award Grant (CDAG) Writing Course</a> (November &ndash; December 2026).</li>
 </ul>

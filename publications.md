@@ -129,7 +129,7 @@ title: Publications
 </div>
 
 <div class="publication-item">
-<p>&ldquo;AI and Curriculum Building.&rdquo; Educator Academy Workshop, Cedars-Sinai Medical Center, Los Angeles, California, November 2026.</p>
+<p>&ldquo;AI and Curriculum Building.&rdquo; <a href="https://www.cedars-sinai.edu/education/professional-training-programs/educator-academy.html" target="_blank" rel="noopener">Educator Academy</a> Workshop, Cedars-Sinai Medical Center, Los Angeles, California, November 2026.</p>
 </div>
 
 <div class="publication-item">
