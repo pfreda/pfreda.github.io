@@ -451,6 +451,16 @@ blockquote {
   font-weight: 500;
 }
 
+.hero-affiliation a {
+  color: #ef7783;
+  background-image: linear-gradient(currentColor, currentColor);
+}
+
+.hero-affiliation a:hover,
+.hero-affiliation a:focus-visible {
+  color: #ffa5ad;
+}
+
 /* Intro Text */
 .intro-text {
   margin-bottom: 2.5rem;
