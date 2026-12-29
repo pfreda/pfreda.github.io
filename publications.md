@@ -9,6 +9,10 @@ title: Publications
   <a href="https://www.researchgate.net/profile/Philip-Freda" class="btn btn-outline" target="_blank" rel="noopener">ResearchGate</a>
 </div>
 
+<div class="hero-image-container">
+  <img src="/assets/images/publications-banner.jpg" alt="Frosted glass research articles with a network of connected citations" class="hero-banner" width="500" height="500">
+</div>
+
 <div class="publications-section">
 <h2>Peer-Reviewed Articles & Reviews</h2>
 
