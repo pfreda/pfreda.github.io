@@ -139,7 +139,6 @@ a:hover {
 
 .wordmark-accent {
   color: var(--color-accent);
-  -webkit-text-fill-color: currentColor;
 }
 
 @supports (-webkit-background-clip: text) or (background-clip: text) {
@@ -439,10 +438,7 @@ blockquote {
 
 .hero-subtitle {
   font-size: 1.15rem;
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--color-text-secondary);
   font-weight: 600;
   margin: 0;
 }
