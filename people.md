@@ -14,7 +14,7 @@ title: People
     </div>
   </div>
   <div class="person-info">
-    <h2>Philip J. Freda, Jr., Ph.D., M.S.</h2>
+    <h2>Philip J. Freda, PhD, MS</h2>
     <p class="person-title">Principal Investigator, FREDA Lab</p>
     <p class="person-affiliation">Assistant Professor<br>Department of Computational Biomedicine<br>Cedars-Sinai Health Sciences University</p>
 
@@ -48,27 +48,27 @@ title: People
       <h3>More About Phil</h3>
       <div class="person-page-links">
         <a href="/cv/" class="page-link-card">
-          <span class="page-link-icon">📄</span>
+          <img class="page-link-icon" src="/assets/images/people-icons/cv.png" alt="" width="48" height="48">
           <span class="page-link-title">CV</span>
           <span class="page-link-desc">Academic curriculum vitae</span>
         </a>
         <a href="/education/" class="page-link-card">
-          <span class="page-link-icon">🎓</span>
+          <img class="page-link-icon" src="/assets/images/people-icons/education.png" alt="" width="48" height="48">
           <span class="page-link-title">Education</span>
           <span class="page-link-desc">Academic background & training</span>
         </a>
         <a href="/teaching/" class="page-link-card">
-          <span class="page-link-icon">👨‍🏫</span>
+          <img class="page-link-icon" src="/assets/images/people-icons/teaching.png" alt="" width="48" height="48">
           <span class="page-link-title">Teaching</span>
           <span class="page-link-desc">Courses & science outreach</span>
         </a>
         <a href="/photography/" class="page-link-card">
-          <span class="page-link-icon">📷</span>
+          <img class="page-link-icon" src="/assets/images/people-icons/photography.png" alt="" width="48" height="48">
           <span class="page-link-title">Photography</span>
           <span class="page-link-desc">Nature & wildlife photography</span>
         </a>
         <a href="/timeline/" class="page-link-card">
-          <span class="page-link-icon">🛤️</span>
+          <img class="page-link-icon" src="/assets/images/people-icons/road.png" alt="" width="48" height="48">
           <span class="page-link-title">The Road So Far</span>
           <span class="page-link-desc">Career timeline & milestones</span>
         </a>
