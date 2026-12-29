@@ -370,7 +370,7 @@ blockquote {
 
 .hero-quote::after {
   z-index: -1;
-  background: linear-gradient(120deg, rgba(126, 231, 135, 0.13), rgba(88, 166, 255, 0.16));
+  background: linear-gradient(120deg, #253e39, #23405a);
   clip-path: polygon(
     0 71%, 4% 64%, 8% 52%, 12% 44%, 15% 43%, 18% 47%,
     22% 58%, 26% 65%, 30% 68%, 35% 66%, 40% 61%, 44% 60%,
