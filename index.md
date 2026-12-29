@@ -9,7 +9,7 @@ show_title: false
   <div class="hero-content">
     <h1>{% include site-wordmark.html %}</h1>
     <p class="hero-subtitle">Frontiers in Research, Engineering, and Design in&nbsp;<span class="wordmark-accent">AI</span></p>
-    <p class="hero-affiliation">@ Cedars-Sinai Health Sciences University</p>
+    <p class="hero-affiliation"><a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">@ Cedars-Sinai Health Sciences University</a></p>
   </div>
 </div>
 
