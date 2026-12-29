@@ -6,11 +6,11 @@ title: Teaching & Science Outreach
 {% include subpage-nav.html %}
 
 <div class="intro-text">
-  <p>Scientists broaden our understanding of the natural world everyday. However, another role of scientists that is too often forgotten or overlooked, is to educate others. Below are some of the programs and activities I have been involved in to fulfill that role.</p>
+  <p>I teach clinical informatics, artificial intelligence, and computational biology. I also mentor student researchers and share science through workshops, public writing, and outreach programs.</p>
 </div>
 
 <div class="hero-image-container">
-  <img src="/assets/images/2026/01/gemini_generated_image_ledbwuledbwuledb.png" alt="Teaching" class="hero-banner">
+  <img src="/assets/images/teaching-banner.jpg" alt="An abstract glass book with a circuit-patterned apple and a scholar’s cap" class="hero-banner">
 </div>
 
 <div class="research-highlights">
@@ -31,10 +31,10 @@ title: Teaching & Science Outreach
         <p style="margin-top: 0;">I developed a lecture entitled <strong>Network Biology, Network Science, and Knowledge Representation</strong> for the Advanced Organoid and Organ-Chips Training Program at the Cedars-Sinai Organoids and Organ-Chips Shared Resources Laboratory.</p>
       </li>
       <li style="margin-top: 1.5rem;">
-        <p style="margin-top: 0;">I serve as a Lecturer for <strong>Clinical Informatics (ME-ME100.01)</strong>, a course taught through <a href="https://medschool.ucla.edu/education/md-education/curriculum" target="_blank" rel="noopener">UCLA's Visiting Student Learning Opportunities (VSLO) program</a>. Delivered approximately 5-6 times per year for clinical resident rotations, the curriculum provides residents with a foundational understanding of clinical informatics, the practical applications of AI/ML in modern healthcare, and the nuances and limitations of current clinical frailty metrics to foster data-driven patient care.</p>
+        <p style="margin-top: 0;">I teach <strong>Clinical Informatics (ME-ME100.01)</strong> through <a href="https://medschool.ucla.edu/education/md-education/curriculum" target="_blank" rel="noopener">UCLA's Visiting Student Learning Opportunities (VSLO) program</a>. The course runs approximately five to six times a year as part of clinical resident rotations. It covers clinical informatics, applications of AI and machine learning in healthcare, and the uses and limitations of clinical frailty measures.</p>
       </li>
       <li style="margin-top: 1.5rem;">
-        <p style="margin-top: 0;">I have co-developed and co-teach a graduate level course in <strong>Artificial Intelligence (HAI 100B)</strong> as part of <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University's</a> PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a>. The course covers topics including:</p>
+        <p style="margin-top: 0;">I co-developed and co-teach <strong>Artificial Intelligence (HAI 100B)</strong> as part of <a href="https://www.cedars-sinai.edu/health-sciences-university.html" target="_blank" rel="noopener">Cedars-Sinai Health Sciences University's</a> PhD program in <a href="https://www.cedars-sinai.edu/education/graduate-school/phd-health-artificial-intelligence.html" target="_blank" rel="noopener">Health Artificial Intelligence</a>. The course covers the following topics.</p>
         <ul>
           <li>Expert Systems</li>
           <li>Probability & Uncertainty</li>
@@ -46,7 +46,7 @@ title: Teaching & Science Outreach
           <li>Data Science & Automated Machine Learning</li>
           <li>Rule-Based Machine Learning</li>
         </ul>
-        <p style="margin-top: 1rem;">Specifically, I developed and teach the following lectures for the course (recordings available on YouTube):</p>
+        <p style="margin-top: 1rem;">Recordings of two lectures I developed for the course are available on YouTube.</p>
         <ul style="list-style: none; padding-left: 0;">
           <li style="display: flex; align-items: flex-start; margin-bottom: 0.5rem;">
             <svg viewBox="0 0 24 24" width="20" height="20" style="fill: #ff0000; margin-right: 8px; flex-shrink: 0; margin-top: 2px;" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -62,38 +62,41 @@ title: Teaching & Science Outreach
   </div>
 
   <div class="research-focus-item">
-    <h3>Lectures & Seminars</h3>
-    <p>I have given the following classroom lectures:</p>
+    <h3>Workshops &amp; Seminars</h3>
     <ul>
-      <li>"Agentic AI in Health Data Science: Building and Evaluating Autonomous Workflows" in the University of Hawai'i's Quantitative Health Sciences Seminar (646).</li>
-      <li>"Inferring opioid use disorder severity from clinical notes: an annotation study" in Dr. Danielle Mowery's graduate Informatics class at the <a href="https://dbei.med.upenn.edu/" target="_blank" rel="noopener">University of Pennsylvania's Department of Biostatistics, Epidemiology, and Informatics</a>.</li>
-      <li>"Using R in your Research" in Dr. Edwin Li's graduate Research Techniques class at <a href="https://www.sju.edu/departments/biology" target="_blank" rel="noopener">Saint Joseph's University Department of Biology</a>.</li>
+      <li><strong>From Prompt to Manuscript: A Hands-On Guide to AI-Assisted Scientific Writing.</strong> Cedars-Sinai Caffeine &amp; Science seminar series, December 14, 2026. In this one-hour session, surgery residents used examples from published clinical papers to practice organizing research ideas, outlining manuscripts, and revising drafts with large language models. We discussed verifying AI-generated claims and references, protecting confidential information, and taking responsibility for the final manuscript.</li>
+      <li><strong><a href="https://giw2026.ksbi.or.kr/agentic-ai-for-in-silico-team-science-from-llm-basics-to-lab-assistant-agents" target="_blank" rel="noopener">Building AI Agents for Biomedical Research</a>.</strong> <a href="https://giw2026.ksbi.or.kr/" target="_blank" rel="noopener">BIOINFO/GIW ISCB-Asia 2026</a>, Seoul, South Korea, November 2026. I co-led this hands-on workshop with Attri Ghosh, covering how to build AI agents, connect them to tools, and coordinate multiple agents on biomedical research tasks.</li>
+      <li><strong>AI and Curriculum Building.</strong> <a href="https://www.cedars-sinai.edu/education/professional-training-programs/educator-academy.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop, Los Angeles, November 2026.</li>
+      <li><strong>Knowledge-Guided Clinical Dataset Engineering with Agentic AI.</strong> <a href="https://www.calstatela.edu/academic/sikand/ai-and-sustainable-healthcare-systems-intelligent-infrastructure-and-precision" target="_blank" rel="noopener">Sikand SITI Center Symposium</a>, Cal State LA, October 2026. I also served on the AI and Sustainable Healthcare Systems Research panel.</li>
+      <li><strong>Unsupervised Clinical Dataset Engineering with Agentic AI.</strong> <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/guerin-childrens.html" target="_blank" rel="noopener">Cedars-Sinai Guerin Children&rsquo;s</a> Data Science Workshop, September 2026.</li>
+      <li><strong>Clinical Dataset Engineering with Agentic AI.</strong> Mini Workshop for Agentic AI Discussion, <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/biomedical-sciences/biomedical-imaging.html" target="_blank" rel="noopener">Cedars-Sinai Biomedical Imaging Research Institute</a>, August 2026.</li>
+      <li><strong>Agentic AI Methods, Systems, and Software for <em>in silico</em> Team Science.</strong> <a href="https://www.iscb.org/ismb2026/home" target="_blank" rel="noopener">Intelligent Systems for Molecular Biology (ISMB)</a>, Washington, DC, July 2026. The workshop covered large language model fundamentals and how to build collaborative AI agents for research. I also joined the conference panel &ldquo;Agents in the Core: How Your Core is Using Agentic AI (Or How it Should Be).&rdquo;</li>
+      <li><strong>Agentic AI in Health Data Science: Building and Evaluating Autonomous Workflows.</strong> <a href="https://jabsom.hawaii.edu/education/departments/qhs/" target="_blank" rel="noopener">University of Hawaiʻi Quantitative Health Sciences</a> Seminar (646), April 2026.</li>
+      <li><strong>Leveraging Automated Machine Learning to Benchmark, Deconstruct, and Compare Frailty Indices.</strong> Cedars-Sinai Clinical Informatics Rotation Seminar, February 2026.</li>
+      <li><strong>StarBASE-GP: Biologically-Guided Automated Machine Learning for Genotype-to-Phenotype Association Analysis.</strong> Cedars-Sinai Computational Biomedicine Grand Rounds, September 2025.</li>
+      <li><strong>From Data to Decisions: AI in Preoperative Risk Assessment for Spinal Fusion.</strong> Cedars-Sinai Division of Informatics Grand Rounds, March 2025.</li>
+      <li><strong>Seminar on ChatGPT.</strong> Health Language Processing Annual Symposium, October 2024.</li>
+      <li><strong>Electronic Health Record (EHR) Data Challenges and Solutions.</strong> Cedars-Sinai Computational Biomedicine Science Café, September 2024.</li>
+      <li><strong>Inferring Opioid Use Disorder Severity from Clinical Notes: An Annotation Study.</strong> Guest lecture in Dr. Danielle Mowery&rsquo;s graduate informatics class, <a href="https://dbei.med.upenn.edu/" target="_blank" rel="noopener">University of Pennsylvania Department of Biostatistics, Epidemiology, and Informatics</a>.</li>
+      <li><strong>Using R in Your Research.</strong> Guest lecture in Dr. Edwin Li&rsquo;s graduate research techniques class, <a href="https://www.sju.edu/departments/biology" target="_blank" rel="noopener">Saint Joseph&rsquo;s University Department of Biology</a>.</li>
     </ul>
   </div>
 
   <div class="research-focus-item">
-    <h3>Workshops</h3>
-    <p>I led &ldquo;From Prompt to Manuscript: A Hands-On Guide to AI-Assisted Scientific Writing&rdquo; for surgery residents in the Cedars-Sinai Caffeine &amp; Science seminar series on December 14, 2026. In this one-hour workshop, residents practiced using large language models to organize research ideas, outline manuscript sections, and revise drafts for clarity. We used examples from published clinical papers and discussed how to verify AI-generated claims and references, protect confidential information, and retain responsibility for the final manuscript.</p>
-    <p>I presented &ldquo;AI and Curriculum Building&rdquo; at the <a href="https://www.cedars-sinai.edu/education/professional-training-programs/educator-academy.html" target="_blank" rel="noopener">Cedars-Sinai Educator Academy</a> Workshop in Los Angeles in November 2026.</p>
-    <p>"Agentic AI Methods, Systems, and Software for <em>in silico</em> Team Science". Presented at the <a href="https://www.iscb.org/ismb2026/home" target="_blank" rel="noopener">Intelligent Systems for Molecular Biology (ISMB) Conference</a> in Washington DC. This workshop guides attendees from foundational large language model concepts to the practical development and deployment of collaborative <em>in silico</em> lab assistant agents designed to accelerate team science.</p>
-  </div>
-
-  <div class="research-focus-item">
-    <h3>Advising Experience</h3>
+    <h3>Advising &amp; Mentorship</h3>
     <ul>
-      <li>In total, I have advised 13 undergraduate and graduate students and interns in research across my positions in academia. One of the most rewarding things to experience as a scientist is to see young people embark on their own research journeys and fall in love with the scientific process.</li>
-      <li>From November 2026 to February 2027, I am mentoring two students in the Long Beach Polytechnic High School Biomedical Research Course through the UCLA and Cedars-Sinai High School Training Program.</li>
-      <li>I contributed to the Cedars-Sinai Career Development Award Grant (CDAG) Writing Course from November to December 2026.</li>
-      <li>I have served as a Faculty Mentor for the Cedars-Sinai Medical Center Clinical Scholars Grant Writing Workshop, reviewing student grants and providing weekly pedagogical feedback and guidance.</li>
+      <li><strong>Research mentorship.</strong> Across my academic appointments, I have mentored 13 undergraduate researchers and research interns.</li>
+      <li><strong>High school research mentorship.</strong> I began mentoring two students in the <a href="https://ctsi.ucla.edu/education-training/high-school-and-undergraduate-programs/long-beach-polytechnic-high-school-program" target="_blank" rel="noopener">Long Beach Polytechnic High School Biomedical Research Program</a> through UCLA and Cedars-Sinai (November 2026 &ndash; February 2027).</li>
+      <li><strong>Grant-writing mentorship.</strong> I served as a faculty mentor for the Cedars-Sinai Clinical Scholars Grant Writing Workshop from February to April 2026, reviewing drafts and giving weekly feedback. I also contributed to the Cedars-Sinai <a href="https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/cancer/education.html" target="_blank" rel="noopener">Career Development Award Grant Writing Course</a> from November to December 2026.</li>
     </ul>
   </div>
 
   <div class="research-focus-item">
-    <h3>Teaching Assistant</h3>
+    <h3>Earlier Teaching</h3>
     <ul>
-      <li>As a Teaching Assistant at Kansas State University, I taught the <a href="https://seasonaladaptation.org/r-group/" target="_blank" rel="noopener">R User Group</a> from 2015-2016, a course dedicated to teaching the core principles of R programming to new users.</li>
-      <li>Also at Kansas State University, I was a Teaching Assistant for "Insects and People" in the Fall of 2016. This course focused on the core principles of insect biology, physiology, and evolution, highlighting the profound interactions between insects and people throughout agriculture, history, faith, and pop culture.</li>
-      <li>I was also a teaching assistant for "Cellular Biology" laboratory at Saint Joseph's University in Spring of 2010.</li>
+      <li>I taught and coordinated the <a href="https://seasonaladaptation.org/r-group/" target="_blank" rel="noopener">R User Group</a> at Kansas State University, introducing new users to R programming.</li>
+      <li>I was a teaching assistant and lecturer for <strong>Insects and People (ENTOM 301)</strong> at Kansas State University. The course covered insect biology, physiology, and evolution and examined the roles insects play in agriculture and culture.</li>
+      <li>I was a teaching assistant for the <strong>Cellular Biology</strong> laboratory at Saint Joseph&rsquo;s University in spring 2010.</li>
     </ul>
   </div>
 
@@ -104,7 +107,7 @@ title: Teaching & Science Outreach
 
   <div class="research-focus-item">
     <h3>SNAP Educator</h3>
-    <p><a href="http://www.wagnerfreeinstitute.org/SNAP.htm" target="_blank" rel="noopener">SNAP</a> or Science, Nature, and Art in Philadelphia, is a program stemming from the <a href="http://www.wagnerfreeinstitute.org/" target="_blank" rel="noopener">Wagner Free Institute of Science</a>, for 6th through 8th graders than focuses on preparing students for science and mathematics courses in high school. As a SNAP educator from 2012-2014, I taught a number of science and mathematics courses in Philadelphia public schools to instill the importance of STEM and encourage students to pursue STEM career paths.</p>
+    <p><a href="http://www.wagnerfreeinstitute.org/SNAP.htm" target="_blank" rel="noopener">SNAP</a> or Science, Nature, and Art in Philadelphia, is a program stemming from the <a href="http://www.wagnerfreeinstitute.org/" target="_blank" rel="noopener">Wagner Free Institute of Science</a>, for sixth- through eighth-graders that focuses on preparing students for science and mathematics courses in high school. As a SNAP educator from 2012-2014, I taught science and mathematics in Philadelphia public schools and introduced students to STEM career paths.</p>
   </div>
 
   <div class="research-focus-item">
