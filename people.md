@@ -15,25 +15,26 @@ title: People
   </div>
   <div class="person-info">
     <h2>Philip J. Freda, Jr., Ph.D., M.S.</h2>
-    <p class="person-title">Principal Investigator</p>
-    <p class="person-affiliation">Research Scientist I<br>Department of Computational Biomedicine<br>Cedars-Sinai Health Sciences University</p>
+    <p class="person-title">Principal Investigator, FREDA Lab</p>
+    <p class="person-affiliation">Assistant Professor<br>Department of Computational Biomedicine<br>Cedars-Sinai Health Sciences University</p>
 
     <div class="person-bio">
-      <p>Phil is a clinical informatician, computational biologist, and AI researcher passionate about making healthcare data work harder for patients. His research focuses on building intelligent systems that can navigate the complexity of real-world clinical data, from messy EHR records to unstructured clinical notes, and transform them into actionable insights for clinicians and researchers. His work also extends to computational genetics, where he develops evolutionary computation approaches for uncovering complex genetic associations.</p>
+      <p>Phil is a clinical informatician who develops AI methods to turn electronic health records (EHRs) into research datasets that human teams can inspect and reproduce. He builds models to predict adverse clinical outcomes from multimodal data and uses clinical notes to characterize substance use, assess the severity of opioid use disorder, and improve predictions of opioid-related outcomes. He studies how to evaluate teams of AI agents and where human input and review can improve their work. He also explores how agents can help researchers generate testable hypotheses from curated biomedical knowledge.</p>
 
-      <p>Before diving into clinical AI, Phil spent years studying thermal biology and evolutionary genetics in fruit flies, earning his Ph.D. from Kansas State University. That training in dealing with noisy biological data, complex interactions, and the importance of rigorous methodology followed him into the clinical domain, where he now applies similar thinking to human health challenges.</p>
+      <p>Phil earned his Ph.D. at Kansas State University, where he studied thermal biology and evolutionary genetics in fruit flies. During postdoctoral training at the University of Pennsylvania’s Perelman School of Medicine and Cedars-Sinai Medical Center, he developed and applied AI and machine learning methods across diverse clinical domains. He continues to develop methods for studying how gene–gene interactions and other non-additive genetic effects shape complex traits.</p>
 
-      <p>When not wrestling with data pipelines or agentic frameworks, Phil can be found exploring Los Angeles with his wife, contemplating the mysteries of evolutionary theory, gaming, watching the Eagles, or searching for the perfect piece of sushi. He's a firm believer that the best science happens at the intersection of curiosity and persistence.</p>
+      <p>Outside the lab, Phil enjoys exploring Los Angeles with his wife, photographing nature and wildlife, gaming, watching the Eagles, and finding the next great meal.</p>
     </div>
 
     <div class="person-interests">
       <h3>Research Interests</h3>
       <ul>
-        <li>Agentic AI systems for clinical data processing</li>
-        <li>Natural language processing for substance use phenotyping</li>
-        <li>Perioperative risk prediction in spine surgery</li>
-        <li>Knowledge graphs for transparent AI workflows</li>
-        <li>Epistasis and gene-gene interactions</li>
+        <li>Agentic AI for clinical data engineering and reproducible EHR datasets</li>
+        <li>Clinical risk prediction in spine surgery and substance use research</li>
+        <li>Experimental evaluation of agentic AI workflows and human–AI collaboration</li>
+        <li>Biomedical hypothesis generation using literature and knowledge graphs</li>
+        <li>Clinical natural language processing and substance use phenotyping</li>
+        <li>Epistasis and non-additive genetic variation in complex traits</li>
       </ul>
     </div>
 
